@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPEV 2025 | Dashboard Executivo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-header glass-effect">
+        <div class="mobile-logo-area">
+            <img src="image-1.png" alt="RJ" style="height: 30px; margin-right: 10px; filter: brightness(0) invert(0);">
+            <div>
+                <h1 style="font-size: 18px; margin:0; line-height:1; color:var(--primary-dark);">SUPEV</h1>
+                <span style="font-size: 10px; letter-spacing: 1px; color: #666;">GESTÃO 2025</span>
+            </div>
+        </div>
+        <div class="mobile-profile-icon">
+            <i class="fas fa-bell" style="color: var(--primary);"></i>
+        </div>
+    </div>
+
+    <div id="photo-modal" class="modal-overlay" onclick="closePhotoModal()">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <div class="mobile-bottom-nav">
+        <button class="mobile-nav-btn active" onclick="showSection('home')">
+            <i class="fas fa-chart-pie"></i>
+            <span>Geral</span>
+        </button>
+        <button class="mobile-nav-btn" onclick="showSection('fortalecimento')">
+            <i class="fas fa-hand-holding-heart"></i>
+            <span>Rede</span>
+        </button>
+        <button class="mobile-nav-btn" onclick="showSection('conscientizacao')">
+            <i class="fas fa-bullhorn"></i>
+            <span>Prev.</span>
+        </button>
+        <button class="mobile-nav-btn" onclick="showSection('serh')">
+            <i class="fas fa-user-friends"></i>
+            <span>SER H</span>
+        </button>
+        <button class="mobile-nav-btn" onclick="showSection('adm')">
+            <i class="fas fa-file-contract"></i>
+            <span>Adm</span>
+        </button>
+    </div>
+
+    <div class="background-decoration"></div>
+
+    <nav class="sidebar">
+        <div class="logo-area">
+            <h1>SUPEV</h1>
+            <p>Painel Estratégico 2025</p>
+        </div>
+        <ul class="nav-links">
+            <li><button class="nav-btn active" onclick="showSection('home')"><i class="fas fa-chart-pie"></i> Visão Geral</button></li>
+            <li><button class="nav-btn" onclick="showSection('fortalecimento')"><i class="fas fa-hand-holding-heart"></i> Rede de Serviços</button></li>
+            <li><button class="nav-btn" onclick="showSection('conscientizacao')"><i class="fas fa-bullhorn"></i> Conscientização</button></li>
+            <li><button class="nav-btn" onclick="showSection('serh')"><i class="fas fa-user-friends"></i> SER H</button></li>
+            <li><button class="nav-btn" onclick="showSection('adm')"><i class="fas fa-file-contract"></i> Adm & Contratos</button></li>
+        </ul>
+        <div style="margin-top: auto; font-size: 10px; opacity: 0.5; text-align: center;">
+            Superintendência de Enfrentamento às Violências
+            <img src="image-1.png" alt="Logo Governo RJ" class="footer-logo">
+        </div>
+    </nav>
+
+    <main class="main-content">
+        
+        <div class="header">
+            <div>
+                <h2 id="page-title">Visão Geral Estratégica</h2>
+                <p style="color: #6B7280; font-size: 14px; margin-top: 5px;">Monitoramento de impacto e entregas.</p>
+            </div>
+            <div class="date-badge"><i class="far fa-calendar-alt"></i> Jan - Dez 2025</div>
+        </div>
+
+        <div id="home" class="section-content active">
+
+            <div class="team-section animate-in delay-5" style="margin-bottom: 30px;">
+                <h4 class="section-title" style="margin-top: 40px; margin-bottom: 20px;">
+                    <i class="fas fa-users" style="color:var(--primary);"></i> Quem Faz Acontecer
+                </h4>
+                
+                <div class="marquee-container">
+                    <div class="marquee-track">
+                        </div>
+                    <div class="marquee-overlay-left"></div>
+                    <div class="marquee-overlay-right"></div>
+                </div>
+            </div>
+
+            <div class="hero-banner animate-in delay-1">
+                <div class="hero-main">
+                    <div class="hero-label">Impacto Total Consolidado</div>
+                    <div class="hero-value">12.415.228</div>
+                    <div class="hero-sub"><i class="fas fa-users"></i> Pessoas Alcançadas em 2025</div>
+                </div>
+                <div style="display: flex; gap: 30px; text-align: right;">
+                    <div>
+                        <div style="font-size: 24px; font-weight: 700;">18.470</div>
+                        <div style="font-size: 11px; opacity: 0.8;">Pessoas Capacitadas</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 24px; font-weight: 700;">10.123</div>
+                        <div style="font-size: 11px; opacity: 0.8;">Atendimentos (Rede)</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 24px; font-weight: 700;">136k</div>
+                        <div style="font-size: 11px; opacity: 0.8;">Downloads App</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="axis-container">
+                
+                <div class="axis-box animate-in delay-2">
+                    <div class="axis-top bg-edu">
+                        <span><i class="fas fa-graduation-cap"></i> Educação & Prevenção</span>
+                        <span style="background:rgba(0,0,0,0.2); padding:2px 8px; border-radius:10px;">18.470</span>
+                    </div>
+                    <div class="axis-content">
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Não é Não (Certificados)</span> <strong>13.146</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#FF4081; --w:85%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>SER H (Palestras)</span> <strong>2.949</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#F48FB1; --w:30%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Homens Prisional (Patrícia Acioli)</span> <strong>1.280</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#880E4F; --w:15%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Rede de Atendimento (CEAMs)</span> <strong>533</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#AD1457; --w:10%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="axis-box animate-in delay-3">
+                    <div class="axis-top bg-attend">
+                        <span><i class="fas fa-hands-helping"></i> Enfrentamento</span>
+                        <span style="background:rgba(0,0,0,0.2); padding:2px 8px; border-radius:10px;">10.123</span>
+                    </div>
+                    <div class="axis-content">
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Ônibus Lilás (Parceiros + Equipe)</span> <strong>5.037</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#7B1FA2; --w:60%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>CEAMs Presencial</span> <strong>4.739</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#9C27B0; --w:55%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Botão de Pânico (App)</span> <strong style="color:#D50000">1.039</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#D50000; --w:12%;"></div></div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>Casa Lar (Acolhimento)</span> <strong>148</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#4A148C; --w:5%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="axis-box animate-in delay-4">
+                    <div class="axis-top bg-tech">
+                        <span><i class="fas fa-mobile-alt"></i> Tech & Mobilização</span>
+                        <span style="background:rgba(0,0,0,0.2); padding:2px 8px; border-radius:10px;">12.4 Mi</span>
+                    </div>
+                    <div class="axis-content">
+                        <div style="text-align:center; padding-bottom:15px; border-bottom:1px solid #eee; margin-bottom:15px;">
+                            <div style="font-size:11px; color:#888;">CAMPANHAS DE MASSA</div>
+                            <div style="font-size:20px; font-weight:800; color:#00ACC1;">12.2 Milhões</div>
+                            <div style="font-size:10px; color:#999;">Trânsito, Contas Luz/Gás, Eventos</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header"><span>App Downloads (Total)</span> <strong>136.164</strong></div>
+                            <div class="progress-track"><div class="progress-fill" style="background:#00BCD4; --w:90%;"></div></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-top:10px;">
+                            <div style="font-size:10px; background:#E0F7FA; padding:4px 8px; border-radius:4px;">iOS: 86k</div>
+                            <div style="font-size:10px; background:#E0F7FA; padding:4px 8px; border-radius:4px;">Android: 49k</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="capillarity-section animate-in delay-5">
+                <h4 class="section-title"><i class="fas fa-map-marked-alt" style="color:var(--primary)"></i> Capilaridade: 50 Municípios Alcançados</h4>
+                <div class="region-wrapper full-view">
+                    <div class="region-block">
+                        <div class="region-name">Baixada Fluminense <span>11</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Belford Roxo</span>
+                            <span class="city-tag">Duque de Caxias</span>
+                            <span class="city-tag">Guapimirim</span>
+                            <span class="city-tag">Itaguaí</span>
+                            <span class="city-tag">Japeri</span>
+                            <span class="city-tag">Magé</span>
+                            <span class="city-tag">Mesquita</span>
+                            <span class="city-tag">Nova Iguaçu</span>
+                            <span class="city-tag">Paracambi</span>
+                            <span class="city-tag">Queimados</span>
+                            <span class="city-tag">São João de Meriti</span>
+                        </div>
+                    </div>
+
+                    <div class="region-block">
+                        <div class="region-name">Lagos / Costa do Sol <span>14</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Araruama</span>
+                            <span class="city-tag">Armação dos Búzios</span>
+                            <span class="city-tag">Arraial do Cabo</span>
+                            <span class="city-tag">Cabo Frio</span>
+                            <span class="city-tag">Carapebus</span>
+                            <span class="city-tag">Casimiro de Abreu</span>
+                            <span class="city-tag">Iguaba Grande</span>
+                            <span class="city-tag">Macaé</span>
+                            <span class="city-tag">Maricá</span>
+                            <span class="city-tag">Quissamã</span>
+                            <span class="city-tag">Rio das Ostras</span>
+                            <span class="city-tag">São Pedro da Aldeia</span>
+                            <span class="city-tag">Saquarema</span>
+                            <span class="city-tag">Rio Bonito</span>
+                        </div>
+                    </div>
+
+                    <div class="region-block">
+                        <div class="region-name">Sul / Centro-Sul <span>12</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Angra dos Reis</span>
+                            <span class="city-tag">Barra do Piraí</span>
+                            <span class="city-tag">Itatiaia</span>
+                            <span class="city-tag">Mangaratiba</span>
+                            <span class="city-tag">Paraty</span>
+                            <span class="city-tag">Paraíba do Sul</span>
+                            <span class="city-tag">Pinheiral</span>
+                            <span class="city-tag">Piraí</span>
+                            <span class="city-tag">Rio Claro</span>
+                            <span class="city-tag">Sapucaia</span>
+                            <span class="city-tag">Vassouras</span>
+                            <span class="city-tag">Volta Redonda</span>
+                        </div>
+                    </div>
+
+                    <div class="region-block">
+                        <div class="region-name">Metropolitana / Capital <span>5</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Itaboraí</span>
+                            <span class="city-tag">Niterói</span>
+                            <span class="city-tag">Rio de Janeiro</span>
+                            <span class="city-tag">São Gonçalo</span>
+                            <span class="city-tag">Tanguá</span>
+                        </div>
+                    </div>
+
+                    <div class="region-block">
+                        <div class="region-name">Região Serrana <span>5</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Cachoeiras de Macacu</span>
+                            <span class="city-tag">Nova Friburgo</span>
+                            <span class="city-tag">Petrópolis</span>
+                            <span class="city-tag">Santa Maria Madalena</span>
+                            <span class="city-tag">Teresópolis</span>
+                        </div>
+                    </div>
+
+                    <div class="region-block">
+                        <div class="region-name">Norte / Noroeste <span>3</span></div>
+                        <div class="city-tags">
+                            <span class="city-tag">Campos dos Goytacazes</span>
+                            <span class="city-tag">Italva</span>
+                            <span class="city-tag">S. Francisco de Itabapoana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="section-title animate-in delay-5">
+                <i class="fas fa-handshake" style="color:var(--primary); font-size: 20px;"></i>
+                Ecossistema de Parcerias 2025
+            </h4>
+
+            <div class="partners-ecosystem animate-in delay-5">
+                <div class="partner-category">
+                    <div class="p-cat-icon"><i class="fas fa-balance-scale"></i></div>
+                    <div class="p-cat-title">Justiça & Segurança</div>
+                    <div class="p-list">
+                        MPRJ • TJ-RJ • OAB Mulher<br>
+                        Defensoria Pública<br>
+                        PMERJ • Polícia Civil (DGPAM)<br>
+                        ISP • CBMERJ
+                    </div>
+                </div>
+                <div class="partner-category">
+                    <div class="p-cat-icon"><i class="fas fa-futbol"></i></div>
+                    <div class="p-cat-title">Clubes & Cultura</div>
+                    <div class="p-list">
+                        C.R. Flamengo • Fluminense F.C.<br>
+                        Vasco da Gama • Botafogo<br>
+                        Liga RJ (Carnaval)<br>
+                        Hotéis RJ
+                    </div>
+                </div>
+                <div class="partner-category">
+                    <div class="p-cat-icon"><i class="fas fa-building"></i></div>
+                    <div class="p-cat-title">Setor Privado</div>
+                    <div class="p-list">
+                        Uber • 99 • Tim<br>
+                        Light • Enel • Naturgy<br>
+                        Windsor • Marriott • Sheraton<br>
+                        Instituto Natura
+                    </div>
+                </div>
+                <div class="partner-category">
+                    <div class="p-cat-icon"><i class="fas fa-university"></i></div>
+                    <div class="p-cat-title">Governo & Estado</div>
+                    <div class="p-list">
+                        Sec. Saúde • Sec. Educação<br>
+                        Sec. Turismo • Sec. Transportes<br>
+                        RioSolidário • EMOP<br>
+                        Min. das Mulheres
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <style>
+            /* Estilo Extra apenas para as Tags de Parceiros */
+            .partner-tag {
+                background: white;
+                border: 1px solid #E1BEE7;
+                color: var(--primary-dark);
+                padding: 8px 16px;
+                border-radius: 20px;
+                font-size: 12px;
+                font-weight: 700;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                transition: all 0.2s;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            }
+            .partner-tag:hover {
+                background: var(--primary);
+                color: white;
+                transform: translateY(-2px);
+                box-shadow: 0 5px 10px rgba(106, 27, 154, 0.2);
+            }
+        </style>
+
+        <div id="fortalecimento" class="section-content">    
+            <div class="sub-nav-container">
+                <button class="sub-tab-btn active" onclick="openSubTab('tab-atendimento')">
+                    <i class="fas fa-hands-helping"></i> Atendimento Direto
+                </button>
+                <button class="sub-tab-btn" onclick="openSubTab('tab-inteligencia')">
+                    <i class="fas fa-brain"></i> Inteligência & Gestão
+                </button>
+            </div>
+
+            <div id="tab-atendimento" class="sub-tab-content active animate-in">
+                
+                <div class="grid-charts" style="margin-bottom: 30px;">
+                    
+                    <div class="card" style="height: auto; padding-bottom: 20px;">
+                        <div class="axis-top bg-attend" style="border-radius: 12px; margin-bottom: 20px;">
+                            <span><i class="fas fa-building"></i> CEAMs (Centros Especializados)</span>
+                            <span class="count-badge">4.739 Atendimentos</span>
+                        </div>
+                        
+                        <div style="height: 250px; position: relative; width: 100%; margin-bottom: 20px;">
+                            <canvas id="chartCeamsDetail"></canvas>
+                        </div>
+
+                        <div style="background: #F3E5F5; border-left: 5px solid #AB47BC; padding: 15px; border-radius: 8px; display: flex; align-items: center; justify-content: space-between;">
+                            <div>
+                                <div style="font-size: 11px; text-transform: uppercase; color: #666; font-weight: 700;">Ações Formativas (Rede)</div>
+                                <div style="font-size: 13px; color: #4A148C;">Palestras e Capacitações Técnicas</div>
+                            </div>
+                            <div style="text-align: right;">
+                                <div style="font-size: 24px; font-weight: 800; color: #7B1FA2;">533</div>
+                                <div style="font-size: 10px; color: #7B1FA2;">Pessoas Impactadas</div>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+                            <div style="font-size: 11px; color: #888; margin-bottom: 5px;"><strong>Entrega Técnica:</strong> Sistema Esperança Garcia</div>
+                            <div class="partners-mini-list">
+                                <span class="mini-tag">Secti</span> 
+                                <span class="mini-tag">Proderj</span> 
+                                <span class="mini-tag">RioSolidário</span> 
+                                <span class="mini-tag">Inst. Natura</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="height: auto; display: flex; flex-direction: column;">
+                        <div class="axis-top bg-edu" style="border-radius: 12px; margin-bottom: 20px;">
+                            <span><i class="fas fa-home"></i> Casa Lar da Mulher</span>
+                            <span class="count-badge">148 Acolhidos</span>
+                        </div>
+
+                        <div style="flex: 1; display: flex; justify-content: center; align-items: center; position: relative;">
+                            <canvas id="chartCasaLar"></canvas>
+                            <div style="position: absolute; text-align: center;">
+                                <div style="font-size: 24px; font-weight: 800; color: #C2185B;">148</div>
+                                <div style="font-size: 10px; text-transform: uppercase;">Total</div>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 20px; display: flex; justify-content: space-around; text-align: center;">
+                            <div>
+                                <div style="font-size: 18px; font-weight: 700; color: #D81B60;">70</div>
+                                <div style="font-size: 11px; color: #888;">Mulheres</div>
+                            </div>
+                            <div>
+                                <div style="font-size: 18px; font-weight: 700; color: #F06292;">78</div>
+                                <div style="font-size: 11px; color: #888;">Crianças</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card full-width animate-in delay-2">
+                    <div class="axis-top bg-attend" style="border-radius: 12px; margin-bottom: 20px;">
+                        <span><i class="fas fa-bus"></i> Ônibus Lilás: Ação Territorial</span>
+                        <span class="count-badge">5.037 Total (91 Equipe + 4.946 Parceiros)</span>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Município</th>
+                                    <th style="text-align: center;">Atend. Equipe SUPEV</th>
+                                    <th style="text-align: center;">Atend. Parceiros</th>
+                                    <th style="text-align: right;">Total Local</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Araruama</td><td align="center">19</td><td align="center">789</td><td align="right"><strong>808</strong></td></tr>
+                                <tr><td>Barra do Piraí</td><td align="center">10</td><td align="center">776</td><td align="right"><strong>786</strong></td></tr>
+                                <tr><td>Teresópolis</td><td align="center">4</td><td align="center">710</td><td align="right"><strong>714</strong></td></tr>
+                                <tr><td>Angra dos Reis</td><td align="center">11</td><td align="center">700</td><td align="right"><strong>711</strong></td></tr>
+                                <tr><td>Pinheiral</td><td align="center">4</td><td align="center">404</td><td align="right"><strong>408</strong></td></tr>
+                                <tr><td>Cabo Frio</td><td align="center">13</td><td align="center">394</td><td align="right"><strong>407</strong></td></tr>
+                                <tr><td>Piraí</td><td align="center">8</td><td align="center">353</td><td align="right"><strong>361</strong></td></tr>
+                                <tr><td>Quissamã</td><td align="center">5</td><td align="center">292</td><td align="right"><strong>297</strong></td></tr>
+                                <tr><td>Campos dos Goytacazes</td><td align="center">14</td><td align="center">250</td><td align="right"><strong>264</strong></td></tr>
+                                <tr><td>Petrópolis</td><td align="center">3</td><td align="center">243</td><td align="right"><strong>246</strong></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="partners-ecosystem" style="margin-top: 15px; background: #F3E5F5; padding: 15px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center;">
+                        <div style="font-size: 12px;">
+                            <strong>Parceiros Institucionais:</strong> Detran, OAB Mulher, Defensoria Pública, Fundação Leão XVIII.
+                        </div>
+                        <div class="city-tag" style="background: white; border-color: var(--primary);">Entrega: Cartilha Orientadora</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-inteligencia" class="sub-tab-content animate-in">
+                
+                <h4 class="section-title">Observatório de Feminicídio</h4>
+                <div class="grid-kpi">
+                    <div class="card">
+                        <div class="kpi-title">Capacitações</div>
+                        <div class="kpi-value">100</div>
+                        <div class="kpi-sub">60 Segurança + 40 Saúde</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Materiais Físicos</div>
+                        <div class="kpi-value">5.950</div>
+                        <div class="kpi-sub">Cartilhas, Folders e Guias</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Acessos Plataforma</div>
+                        <div class="kpi-value">2.187</div>
+                        <div class="kpi-sub">Período: Ago-Dez</div>
+                    </div>
+                    <div class="card" style="background: #E3F2FD; border: 1px solid #BBDEFB;">
+                        <div class="kpi-title" style="color: #0D47A1;">Pacto Estadual</div>
+                        <div class="kpi-value" style="color: #0D47A1;">45</div>
+                        <div class="kpi-sub" style="color: #1565C0;">Capacitados no ISP</div>
+                    </div>
+                </div>
+
+                <div class="grid-charts">
+                    <div class="card full-width">
+                        <div class="axis-top bg-tech" style="border-radius: 12px; margin-bottom: 20px;">
+                            <span><i class="fas fa-laptop-code"></i> Entregas Técnicas Relevantes</span>
+                        </div>
+                        
+                        <div class="partners-ecosystem" style="grid-template-columns: repeat(4, 1fr);">
+                            <div class="partner-category">
+                                <div class="p-cat-icon"><i class="fas fa-chart-bar"></i></div>
+                                <div class="p-cat-title">Plataforma de Dados</div>
+                                <div class="p-list">Integração estatística completa (observatoriofeminicidiorj).</div>
+                            </div>
+                            <div class="partner-category">
+                                <div class="p-cat-icon"><i class="fas fa-project-diagram"></i></div>
+                                <div class="p-cat-title">Monitoramento BI</div>
+                                <div class="p-list">Criação de Power BI para gestão mensal.</div>
+                            </div>
+                            <div class="partner-category">
+                                <div class="p-cat-icon"><i class="fas fa-book"></i></div>
+                                <div class="p-cat-title">Cartilhas</div>
+                                <div class="p-list">Material informativo para público externo.</div>
+                            </div>
+                            <div class="partner-category">
+                                <div class="p-cat-icon"><i class="fas fa-user-graduate"></i></div>
+                                <div class="p-cat-title">Guias Técnicos</div>
+                                <div class="p-list">Apoio à formação da rede de serviços.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="partners-ecosystem" style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 15px;">
+                            <div class="kpi-title" style="margin-top: 25px; text-align: center;">Rede de Parcerias Acadêmicas e Governamentais</div>
+                            <div class="partners-mini-list" style="margin-top: 10px;">
+                                <span class="mini-tag">UFRJ</span>
+                                <span class="mini-tag">ISP</span>
+                                <span class="mini-tag">CEDIM</span>
+                                <span class="mini-tag">Defensoria Pública</span>
+                                <span class="mini-tag">Comissão Mulher ALERJ</span>
+                                <span class="mini-tag">Sec. Segurança</span>
+                                <span class="mini-tag">Sec. Saúde</span>
+                                <span class="mini-tag">Sec. Educação</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="conscientizacao" class="section-content">
+    
+            <div class="sub-nav-container">
+                <button class="sub-tab-btn active" onclick="openSubTab('tab-naoenao')">
+                    <i class="fas fa-bullhorn"></i> Campanha "Não é Não"
+                </button>
+                <button class="sub-tab-btn" onclick="openSubTab('tab-app')">
+                    <i class="fas fa-mobile-alt"></i> App Rede Mulher
+                </button>
+                <button class="sub-tab-btn" onclick="openSubTab('tab-nos')">
+                    <i class="fas fa-school"></i> Nós+Seguras
+                </button>
+            </div>
+
+            <div id="tab-naoenao" class="sub-tab-content active animate-in">
+                
+                <div class="grid-kpi">
+                    <div class="card" style="background: linear-gradient(135deg, #E91E63 0%, #C2185B 100%); color: white;">
+                        <div class="kpi-title" style="color: rgba(255,255,255,0.8);">Alcance Total Estimado</div>
+                        <div class="kpi-value" style="color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">12.2 Mi</div>
+                        <div class="kpi-sub" style="color: rgba(255,255,255,0.9);"><i class="fas fa-eye"></i> Pessoas Impactadas</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Materiais Distribuídos</div>
+                        <div class="kpi-value">41.736</div>
+                        <div class="kpi-sub">Leques, Adesivos, Cartilhas</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Capacitação (Protocolo)</div>
+                        <div class="kpi-value">13.146</div>
+                        <div class="kpi-sub highlight-green">Certificados Emitidos</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Selo Mulher+Segura</div>
+                        <div class="kpi-value">11</div>
+                        <div class="kpi-sub">Estabelecimentos Elegíveis</div>
+                    </div>
+                </div>
+
+                <div class="grid-charts">
+                    <div class="card chart-container full-width">
+                        <div class="axis-top bg-edu" style="border-radius: 12px; margin-bottom: 20px;">
+                            <span><i class="fas fa-broadcast-tower"></i> Canais de Alcance (Massa) - Milhões de Pessoas</span>
+                        </div>
+                        <div style="height: 250px;">
+                            <canvas id="chartNaoENao"></canvas>
+                        </div>
+                        <div style="margin-top: 20px; font-size: 11px; color: #666; display: flex; gap: 15px; flex-wrap: wrap;">
+                            <strong>Eventos Específicos:</strong>
+                            <span><i class="fas fa-futbol"></i> Maracanã (Fla-Flu): 69k</span>
+                            <span><i class="fas fa-futbol"></i> Nilton Santos (Botafogo): 34k</span>
+                            <span><i class="fas fa-car"></i> Uber: 188k Motoristas</span>
+                        </div>
+                    </div>
+
+                    <div class="card full-width animate-in delay-3" style="margin-top: 0px;">
+                        <h4 class="section-title-card" style="font-size: 14px; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-handshake" style="color: var(--primary);"></i> Rede de Articulação e Impacto
+                        </h4>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                            
+                            <div style="background: #FAFAFA; padding: 20px; border-radius: 16px; border-left: 4px solid #C2185B;">
+                                <div style="font-size: 11px; font-weight: 800; color: #880E4F; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px;">
+                                    <i class="fas fa-ticket-alt"></i> Eventos de Massa & Estádios
+                                </div>
+                                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                    <span class="city-tag" style="border-color: #C2185B; color: #C2185B; background: white;">LIGA RJ (Carnaval)</span>
+                                    <span class="city-tag">Maracanã</span>
+                                    <span class="city-tag">Nilton Santos</span>
+                                    <span class="city-tag">Doce Maravilha</span>
+                                    <span class="city-tag">Sind. Bares e Restaurantes</span>
+                                </div>
+                            </div>
+
+                            <div style="background: #FAFAFA; padding: 20px; border-radius: 16px; border-left: 4px solid #1976D2;">
+                                <div style="font-size: 11px; font-weight: 800; color: #0D47A1; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px;">
+                                    <i class="fas fa-bus"></i> Transporte & Apps
+                                </div>
+                                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                    <span class="city-tag" style="background: black; color: white; border: none;">Uber</span>
+                                    <span class="city-tag" style="background: #FFCA28; color: black; border: none;">99</span>
+                                    <span class="city-tag">MetrôRio</span>
+                                    <span class="city-tag">Supervia</span>
+                                    <span class="city-tag">Barcas</span>
+                                    <span class="city-tag">Rio Ônibus</span>
+                                </div>
+                            </div>
+
+                            <div style="background: #FAFAFA; padding: 20px; border-radius: 16px; border-left: 4px solid #FBC02D;">
+                                <div style="font-size: 11px; font-weight: 800; color: #F57F17; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px;">
+                                    <i class="fas fa-bolt"></i> Energia & Serviços
+                                </div>
+                                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                    <span class="city-tag">Enel</span>
+                                    <span class="city-tag">Naturgy</span>
+                                    <span class="city-tag">Light</span>
+                                    <span class="city-tag">TIM</span>
+                                </div>
+                            </div>
+
+                            <div style="background: #FAFAFA; padding: 20px; border-radius: 16px; border-left: 4px solid #5D4037;">
+                                <div style="font-size: 11px; font-weight: 800; color: #3E2723; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px;">
+                                    <i class="fas fa-hotel"></i> Hotelaria & Turismo
+                                </div>
+                                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                    <span class="city-tag">Hotéis RJ</span>
+                                    <span class="city-tag">Windsor</span>
+                                    <span class="city-tag">Marriott</span>
+                                    <span class="city-tag">Sheraton</span>
+                                    <span class="city-tag">Sec. Turismo</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid #eee; font-size: 11px; color: #888; display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-shield-alt"></i> <strong>Apoio Institucional:</strong> Ministério Público (MPRJ), Defensoria Pública e Livre de Assédio (Assessoria Técnica).
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-app" class="sub-tab-content animate-in">
+                
+                <div class="grid-charts">
+                    <div class="card chart-container">
+                        <div class="axis-top bg-tech" style="border-radius: 12px; margin-bottom: 20px;">
+                            <span><i class="fas fa-download"></i> Base de Usuárias (Downloads)</span>
+                            <span class="count-badge">Total: 136.164</span>
+                        </div>
+                        <div style="height: 220px; position: relative;">
+                            <canvas id="chartAppOS"></canvas>
+                        </div>
+                        <div style="margin-top: 15px; display: flex; justify-content: space-around; text-align: center;">
+                            <div>
+                                <div style="font-size: 18px; font-weight: 800; color: #4A148C;">86.3k</div>
+                                <div style="font-size: 10px; color: #888;"><i class="fab fa-apple"></i> iOS</div>
+                            </div>
+                            <div>
+                                <div style="font-size: 18px; font-weight: 800; color: #AB47BC;">49.8k</div>
+                                <div style="font-size: 10px; color: #888;"><i class="fab fa-android"></i> Android</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="display: flex; flex-direction: column; justify-content: center; background: #FFEBEE; border: 1px solid #FFCDD2;">
+                        <div style="text-align: center;">
+                            <div style="background: #D32F2F; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin: 0 auto 15px auto; font-size: 24px; box-shadow: 0 10px 20px rgba(211, 47, 47, 0.3); animation: pulseRed 2s infinite;">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div style="font-size: 14px; color: #B71C1C; text-transform: uppercase; font-weight: 700;">Botão de Emergência</div>
+                            <div style="font-size: 48px; font-weight: 900; color: #B71C1C; margin: 10px 0;">1.039</div>
+                            <div style="font-size: 12px; color: #D32F2F;">Acionamentos Reais (190)</div>
+                            <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.1);">
+                                <div style="font-size: 11px; color: #B71C1C;"><strong>Sala Lilás Virtual:</strong> 41 Atendimentos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card full-width" style="padding: 25px;">
+                    <h4 class="section-title-card">
+                        <i class="fas fa-rocket" style="color: var(--accent);"></i>
+                        Funcionalidades de Inovação
+                    </h4>
+                    
+                    <div class="innovation-grid">
+                        
+                        <div class="innovation-box">
+                            <div class="inn-icon-bg" style="background: #E1BEE7; color: #4A148C;">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="inn-content">
+                                <div class="inn-title">Sala Lilás Virtual</div>
+                                <div class="inn-desc">Atendimento especializado remoto direto pelo App.</div>
+                            </div>
+                        </div>
+
+                        <div class="innovation-box">
+                            <div class="inn-icon-bg" style="background: #E3F2FD; color: #1565C0;">
+                                <i class="fas fa-comment-dots"></i>
+                            </div>
+                            <div class="inn-content">
+                                <div class="inn-title">Conte Sua História</div>
+                                <div class="inn-desc">Espaço seguro para relatos anônimos e escuta.</div>
+                            </div>
+                        </div>
+
+                        <div class="innovation-box">
+                            <div class="inn-icon-bg" style="background: #E0F2F1; color: #00695C;">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <div class="inn-content">
+                                <div class="inn-title">Georreferenciamento</div>
+                                <div class="inn-desc">Mapa inteligente da rede de atendimento próxima.</div>
+                            </div>
+                        </div>
+
+                        <div class="innovation-box">
+                            <div class="inn-icon-bg" style="background: #FFF3E0; color: #EF6C00;">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <div class="inn-content">
+                                <div class="inn-title">Quiz Educativo</div>
+                                <div class="inn-desc">Gamificação para ensinar sobre tipos de violência.</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-nos" class="sub-tab-content animate-in">
+                
+                <div class="grid-kpi">
+                    <div class="card">
+                        <div class="kpi-title">Profissionais Formados</div>
+                        <div class="kpi-value">260</div>
+                        <div class="kpi-sub">Total (Saúde + Educação)</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Saúde</div>
+                        <div class="kpi-value">140</div>
+                        <div class="kpi-sub">4 Turmas realizadas</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Educação</div>
+                        <div class="kpi-value">120</div>
+                        <div class="kpi-sub">2 Turmas realizadas</div>
+                    </div>
+                    <div class="card">
+                        <div class="kpi-title">Municípios Impactados</div>
+                        <div class="kpi-value">21</div>
+                        <div class="kpi-sub">Formação PSE</div>
+                    </div>
+                </div>
+
+                <div class="card full-width">
+                    <div class="axis-top bg-edu" style="border-radius: 12px; margin-bottom: 20px;">
+                        <span><i class="fas fa-map-marker-alt"></i> Municípios Atingidos (Formação PSE)</span>
+                    </div>
+                    
+                    <div class="city-tags" style="justify-content: center; gap: 10px;">
+                        <span class="city-tag">Arraial do Cabo</span>
+                        <span class="city-tag">Barra do Piraí</span>
+                        <span class="city-tag">Belford Roxo</span>
+                        <span class="city-tag">Cachoeiras de Macacu</span>
+                        <span class="city-tag">Carapebus</span>
+                        <span class="city-tag">Duque de Caxias</span>
+                        <span class="city-tag">Guapimirim</span>
+                        <span class="city-tag">Itaguaí</span>
+                        <span class="city-tag">Italva</span>
+                        <span class="city-tag">Niterói</span>
+                        <span class="city-tag">Paraíba do Sul</span>
+                        <span class="city-tag">Petrópolis</span>
+                        <span class="city-tag">Queimados</span>
+                        <span class="city-tag">Quissamã</span>
+                        <span class="city-tag">Rio de Janeiro</span>
+                        <span class="city-tag">Santa Maria Madalena</span>
+                        <span class="city-tag">São Francisco de Itabapoana</span>
+                        <span class="city-tag">São Gonçalo</span>
+                        <span class="city-tag">São João de Meriti</span>
+                        <span class="city-tag">Saquarema</span>
+                        <span class="city-tag">Tanguá</span>
+                    </div>
+                </div>
+
+                <div class="grid-split animate-in delay-5">
+                    <div class="card">
+                        <h4 class="section-title-card">
+                            <i class="fas fa-handshake" style="color: var(--primary);"></i> 
+                            Parcerias Estratégicas
+                        </h4>
+                        <div class="impact-list">
+                            <div class="impact-item">
+                                <div class="impact-icon" style="background: #E1BEE7; color: #4A148C;">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div>
+                                    <div class="impact-title">Instituto Serenas</div>
+                                    <div class="impact-sub">Assessoria Técnica Especializada</div>
+                                </div>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon" style="background: #E3F2FD; color: #1565C0;">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <div>
+                                    <div class="impact-title">Secretaria de Educação</div>
+                                    <div class="impact-sub">Governo do Estado</div>
+                                </div>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon" style="background: #E0F2F1; color: #00695C;">
+                                    <i class="fas fa-hospital"></i>
+                                </div>
+                                <div>
+                                    <div class="impact-title">Secretaria de Saúde</div>
+                                    <div class="impact-sub">Governo do Estado</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4 class="section-title-card">
+                            <i class="fas fa-clipboard-check" style="color: var(--primary);"></i> 
+                            Entregas Relevantes
+                        </h4>
+                        <div class="checklist-container">
+                            <div class="check-box">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Diagnóstico completo sobre violências de gênero no ambiente escolar.</span>
+                            </div>
+                            <div class="check-box">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Material pedagógico de apoio para docentes e gestores.</span>
+                            </div>
+                            <div class="check-box" style="opacity: 0.7;">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Cronograma de expansão para novas turmas (2026).</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <style>
+        @keyframes pulseRed {
+            0% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.7); transform: scale(1); }
+            70% { box-shadow: 0 0 0 10px rgba(211, 47, 47, 0); transform: scale(1.1); }
+            100% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0); transform: scale(1); }
+        }
+        </style>
+
+        <div id="serh" class="section-content">
+
+            <div class="card full-width animate-in delay-1" style="background: linear-gradient(135deg, #311B92 0%, #512DA8 100%); color: white; margin-bottom: 30px; position: relative; overflow: hidden;">
+                <div style="position: absolute; right: -50px; top: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.05); border-radius: 50%;"></div>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 1;">
+                    <div style="flex: 1; padding-right: 20px;">
+                        <div style="text-transform: uppercase; font-size: 12px; letter-spacing: 2px; opacity: 0.8; margin-bottom: 10px;">Indicador de Ouro</div>
+                        <h2 style="font-size: 28px; font-weight: 800; margin-bottom: 5px;">Queda Drástica na Reincidência</h2>
+                        <p style="font-size: 14px; opacity: 0.9;">Monitoramento realizado na Unidade Prisional Patrícia Acioli.</p>
+                    </div>
+                    
+                    <div style="display: flex; gap: 40px; align-items: flex-end;">
+                        <div style="text-align: center; opacity: 0.6;">
+                            <div style="font-size: 32px; font-weight: 700;">17%</div>
+                            <div style="font-size: 11px; text-transform: uppercase;">Taxa de Referência</div>
+                        </div>
+                        <div style="font-size: 30px; padding-bottom: 10px;"><i class="fas fa-arrow-right"></i></div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 48px; font-weight: 900; color: #00E676; text-shadow: 0 0 20px rgba(0, 230, 118, 0.4);">2.3%</div>
+                            <div style="font-size: 11px; text-transform: uppercase; color: #00E676; font-weight: 700;">Com SER H</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-kpi">
+                <div class="card animate-in delay-2">
+                    <div class="kpi-title">Homens no Sistema</div>
+                    <div class="kpi-value">1.280</div>
+                    <div class="kpi-sub">Participantes (Patrícia Acioli)</div>
+                </div>
+                <div class="card animate-in delay-2">
+                    <div class="kpi-title">Palestras Realizadas</div>
+                    <div class="kpi-value">32</div>
+                    <div class="kpi-sub">Público Geral: 2.949</div>
+                </div>
+                <div class="card animate-in delay-2">
+                    <div class="kpi-title">Municípios Ativos</div>
+                    <div class="kpi-value">40</div>
+                    <div class="kpi-sub">Profissionais Formados: 146</div>
+                </div>
+                <div class="card animate-in delay-2">
+                    <div class="kpi-title">Turmas Realizadas</div>
+                    <div class="kpi-value">5</div>
+                    <div class="kpi-sub">Manhã e Tarde</div>
+                </div>
+            </div>
+
+            <div class="grid-charts">
+                
+                <div class="card chart-container animate-in delay-3">
+                    <div class="axis-top bg-edu" style="border-radius: 12px; margin-bottom: 20px; background: linear-gradient(135deg, #37474F, #546E7A);">
+                        <span><i class="fas fa-city"></i> Top 5 Municípios (Grupos/Ações)</span>
+                    </div>
+                    <div style="height: 250px;">
+                        <canvas id="chartSerHMunicipios"></canvas>
+                    </div>
+                    <div style="margin-top: 15px; font-size: 11px; color: #666; text-align: center;">
+                        Destaque para <strong>Cabo Frio</strong> com 21 profissionais capacitados.
+                    </div>
+                </div>
+
+                <div class="partners-ecosystem card animate-in delay-3">
+                    <h4 class="section-title-card" style="font-size: 14px; margin-bottom: 20px;">Parcerias de Impacto</h4>
+                    
+                    <div style="background: #FAFAFA; padding: 15px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #4A148C;">
+                        <div style="font-size: 11px; font-weight: 700; color: #555; margin-bottom: 10px; text-transform: uppercase;">Esporte & Visibilidade</div>
+                        <div style="display: flex; gap: 15px;">
+                            <span class="city-tag" style="border-color: #C62828; color: #C62828;"><i class="fas fa-futbol"></i> C.R. Flamengo</span>
+                            <span class="city-tag" style="border-color: #2E7D32; color: #2E7D32;"><i class="fas fa-futbol"></i> Fluminense F.C.</span>
+                        </div>
+                    </div>
+
+                    <div style="background: #FAFAFA; padding: 15px; border-radius: 12px; border-left: 4px solid #1976D2;">
+                        <div style="font-size: 11px; font-weight: 700; color: #555; margin-bottom: 10px; text-transform: uppercase;">Apoio Institucional</div>
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                            <span class="city-tag">CBMERJ (Bombeiros)</span>
+                            <span class="city-tag">Light</span>
+                            <span class="city-tag">FAETEC</span>
+                            <span class="city-tag">CIEE</span>
+                            <span class="city-tag">IFRJ</span>
+                            <span class="city-tag">Inst. Mapear</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card full-width animate-in delay-4" style="margin-top: 20px;">
+                <div class="kpi-title" style="margin-bottom: 15px;">Presença Estadual (Lista Completa)</div>
+                <div class="city-tags">
+                    <span class="city-tag">Angra dos Reis (1)</span>
+                    <span class="city-tag">Araruama (1)</span>
+                    <span class="city-tag">Búzios (4)</span>
+                    <span class="city-tag">Arraial do Cabo (1)</span>
+                    <span class="city-tag">Barra do Piraí (3)</span>
+                    <span class="city-tag">Belford Roxo (3)</span>
+                    <span class="city-tag" style="background: #E1BEE7; border-color: #4A148C; color: #4A148C; font-weight: bold;">Cabo Frio (21)</span>
+                    <span class="city-tag">Cachoeiras (2)</span>
+                    <span class="city-tag">Casimiro (7)</span>
+                    <span class="city-tag">Duque de Caxias (6)</span>
+                    <span class="city-tag">Guapimirim (5)</span>
+                    <span class="city-tag">Itatiaia (1)</span>
+                    <span class="city-tag">Japeri (5)</span>
+                    <span class="city-tag">Macaé (8)</span>
+                    <span class="city-tag">Magé (4)</span>
+                    <span class="city-tag">Mangaratiba (4)</span>
+                    <span class="city-tag">Maricá (3)</span>
+                    <span class="city-tag">Mesquita (1)</span>
+                    <span class="city-tag">Niterói (4)</span>
+                    <span class="city-tag">Nova Friburgo (1)</span>
+                    <span class="city-tag">Paracambi (4)</span>
+                    <span class="city-tag">Paraty (2)</span>
+                    <span class="city-tag" style="font-weight: bold;">Petrópolis (9)</span>
+                    <span class="city-tag">Quissamã (6)</span>
+                    <span class="city-tag">Rio Bonito (4)</span>
+                    <span class="city-tag">Rio das Ostras (5)</span>
+                    <span class="city-tag" style="font-weight: bold;">Rio de Janeiro (8)</span>
+                    <span class="city-tag">São Gonçalo (2)</span>
+                    <span class="city-tag">São João (1)</span>
+                    <span class="city-tag">São Pedro (7)</span>
+                    <span class="city-tag">Sapucaia (3)</span>
+                    <span class="city-tag">Saquarema (6)</span>
+                    <span class="city-tag">Vassouras (3)</span>
+                    <span class="city-tag">Volta Redonda (1)</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="adm" class="section-content">
+            <div class="card full-width animate-in delay-1" style="background: linear-gradient(135deg, #00695C 0%, #00897B 100%); color: white; margin-bottom: 30px; border: 1px solid rgba(255,255,255,0.2);">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8; margin-bottom: 8px;">Investimento Federal Captado</div>
+                        <h2 style="font-size: 32px; font-weight: 800; margin-bottom: 5px;">Casas da Mulher Brasileira</h2>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-top: 15px;">
+                            <div style="background: rgba(255,255,255,0.15); padding: 5px 15px; border-radius: 20px; font-size: 12px; display: flex; align-items: center; gap: 8px;">
+                                <i class="far fa-calendar-alt"></i> Vigência: Dez/2024 a Dez/2028
+                            </div>
+                        </div>
+                    </div>
+                    <div style="text-align: right;">
+                        <div style="font-size: 48px; font-weight: 900; text-shadow: 0 4px 10px rgba(0,0,0,0.3);">R$ 28.5 Mi</div>
+                        <div style="font-size: 12px; opacity: 0.9;">Total de Repasse (Caixa Econômica)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-charts" style="margin-bottom: 30px;">
+                <div class="card animate-in delay-2" style="border-top: 5px solid #004D40;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <div>
+                            <h4 style="color: #004D40; margin-bottom: 5px;">Rio de Janeiro</h4>
+                            <span style="font-size: 11px; color: #666;">Contrato Nº 969796/2024</span>
+                        </div>
+                        <div style="background: #E0F2F1; color: #00695C; padding: 5px 10px; border-radius: 8px; font-weight: 800;">R$ 19.0 Mi</div>
+                    </div>
+                    <div style="font-size: 12px; color: #555; line-height: 1.6;">
+                        <strong>Status:</strong> Em fase de projetos e licenciamento.<br>
+                        <strong>Parceria:</strong> Prefeitura do Rio de Janeiro.
+                    </div>
+                </div>
+
+                <div class="card animate-in delay-2" style="border-top: 5px solid #004D40;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <div>
+                            <h4 style="color: #004D40; margin-bottom: 5px;">Volta Redonda</h4>
+                            <span style="font-size: 11px; color: #666;">Contrato Nº 970440/2024</span>
+                        </div>
+                        <div style="background: #E0F2F1; color: #00695C; padding: 5px 10px; border-radius: 8px; font-weight: 800;">R$ 9.5 Mi</div>
+                    </div>
+                    <div style="font-size: 12px; color: #555; line-height: 1.6;">
+                        <strong>Status:</strong> Em fase de projetos e licenciamento.<br>
+                        <strong>Parceria:</strong> Prefeitura de Volta Redonda.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card full-width animate-in delay-2" style="margin-bottom: 35px;">
+                <h4 class="section-title-card">
+                    <i class="fas fa-handshake" style="color: var(--primary);"></i>
+                    Parceiros da Implantação
+                </h4>
+                
+                <div class="partners-ecosystem" style="grid-template-columns: repeat(4, 1fr);">
+                    
+                    <div class="partner-category">
+                        <div class="p-cat-icon" style="color: #00695C; background: #E0F2F1;">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <div class="p-cat-title" style="color: #004D40;">União</div>
+                        <div class="p-list">
+                            Ministério das Mulheres
+                        </div>
+                    </div>
+
+                    <div class="partner-category">
+                        <div class="p-cat-icon" style="color: #F57F17; background: #FFF3E0;">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <div class="p-cat-title" style="color: #E65100;">Obras & Repasse</div>
+                        <div class="p-list">
+                            Caixa Econômica<br>
+                            EMOP (Obras)
+                        </div>
+                    </div>
+
+                    <div class="partner-category">
+                        <div class="p-cat-icon" style="color: #4A148C; background: #F3E5F5;">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <div class="p-cat-title" style="color: #4A148C;">Justiça</div>
+                        <div class="p-list">
+                            MPRJ • Defensoria<br>
+                            Tribunal de Justiça (TJ-RJ)
+                        </div>
+                    </div>
+
+                    <div class="partner-category">
+                        <div class="p-cat-icon" style="color: #1565C0; background: #E3F2FD;">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="p-cat-title" style="color: #0D47A1;">Segurança</div>
+                        <div class="p-list">
+                            Polícia Civil (DGPAM)<br>
+                            PMERJ (Patrulha)
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3 class="section-title"><i class="fas fa-file-signature" style="color:var(--primary)"></i> Execução Contratual SUPEV</h3> 
+            <div class="grid-charts">
+                <div class="card full-width animate-in delay-3 table-wrapper">
+                    <div class="axis-top bg-attend" style="margin-bottom: 15px; border-radius: 8px; padding: 10px 15px;">
+                        <span><i class="fas fa-history"></i> Contratos Executados em 2025</span>
+                        <span style="font-size: 14px; opacity: 0.8;">Total: R$ 2.054.466,04</span>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Nº Contrato</th>
+                                <th>Objeto</th>
+                                <th>Valor</th>
+                                <th style="text-align: center;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 006/2024</td>
+                                <td><strong>Observatório de Feminicídio</strong></td>
+                                <td>R$ 900.000,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-active">ATIVO</span></td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 008/2024</td>
+                                <td><strong>MAPEAR (GR Patrícia Acioli)</strong></td>
+                                <td>R$ 384.040,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-blue">ADITIVADO</span></td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 005/2024</td>
+                                <td><strong>Livre de Assédio</strong></td>
+                                <td>R$ 770.426,04</td>
+                                <td style="text-align: center;"><span class="status-badge status-closed">ENCERRADO (28/11)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card full-width animate-in delay-4 table-wrapper">
+                    <div class="axis-top bg-tech" style="margin-bottom: 15px; border-radius: 8px; padding: 10px 15px;">
+                        <span><i class="fas fa-file-contract"></i> Novos Contratos e Aditivos 2025</span>
+                        <span style="font-size: 14px; opacity: 0.8;">Total: R$ 2.847.960,00</span>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Nº Contrato</th>
+                                <th>Objeto</th>
+                                <th>Valor</th>
+                                <th style="text-align: center;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 007/2025</td>
+                                <td><strong>MAPEAR (GR Municípios)</strong></td>
+                                <td>R$ 1.476.920,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-active">ATIVO</span></td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 015/2025</td>
+                                <td><strong>Livre de Assédio (Novo)</strong></td>
+                                <td>R$ 600.000,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-active">ATIVO</span></td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">1º ADITIVO 008</td>
+                                <td><strong>Extensão GR Patrícia Acioli</strong></td>
+                                <td>R$ 471.040,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-active">ATIVO</span></td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 15px; font-weight: 800; color: var(--primary);">SEM 013/2025</td>
+                                <td><strong>Festival WOW</strong></td>
+                                <td>R$ 300.000,00</td>
+                                <td style="text-align: center;"><span class="status-badge status-closed">ENCERRADO</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
